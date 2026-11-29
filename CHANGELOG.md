@@ -1,5 +1,14 @@
 # Changelog
 
+## Facet 1.3.1 - 2026-11-29
+
+Buying Pro from Facet now opens checkout in the language used by the app. This release also clarifies first-run guidance, the Free and Pro feature lists, and trial and purchase wording across seven languages.
+
+### Downloads
+
+- [Facet 1.3.1 DMG](https://github.com/QuartzInkStudio/Facet/releases/download/v1.3.1/Facet-1.3.1.dmg) for manual installation.
+- [Facet 1.3.1 Sparkle ZIP](https://github.com/QuartzInkStudio/Facet/releases/download/v1.3.1/Facet-1.3.1.zip) for in-app updates.
+
 ## Facet 1.3.0 - 2026-11-28
 
 ### Improved

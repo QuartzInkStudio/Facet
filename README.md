@@ -1,9 +1,11 @@
 # Facet — a free classic Launchpad replacement for Mac
 
-[![Download Facet 1.3.0](https://img.shields.io/badge/Download_Facet_1.3.0-DMG-8B5CF6?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/QuartzInkStudio/Facet/releases/download/v1.3.0/Facet-1.3.0.dmg)
+[![Download Facet 1.3.1](https://img.shields.io/badge/Download_Facet_1.3.1-DMG-8B5CF6?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/QuartzInkStudio/Facet/releases/download/v1.3.1/Facet-1.3.1.dmg)
 [![Facet website](https://img.shields.io/badge/Website-facetlauncher.com-17131F?style=for-the-badge)](https://facetlauncher.com/)
 
 Facet restores the familiar fullscreen app grid, keyboard search, folders, manual ordering, and Launchpad layout import on modern macOS. The fullscreen launcher and its existing global toggle shortcut remain free. Facet Pro is an optional one-time upgrade for compact mode, advanced customization, and Launch Sets with per-Mode shortcuts. Facet 1.0.29 adds Pro resources to custom Modes: up to 12 websites, files, or folders per Mode. Search resources and open them one at a time; Launch Set selection lists apps first, then resources. Compact mode keeps its classic app view and shows an optional resource switch only for Modes with configured resources. These resource features require active Pro.
+
+Facet 1.3.1 opens Pro checkout in the language used by the app and clarifies onboarding and terminology across seven languages.
 
 Facet 1.3.0 lets Facet Pro restore saved Launch Set window positions and sizes across multiple displays. If a saved display is unavailable, Facet skips that window; app and resource requests still proceed. Positions saved before multi-display support restore on the primary display.
 
@@ -19,17 +21,17 @@ Facet 1.0.30 lets you find and open Keychain Access and other macOS system utili
 
 ## Download
 
-- [Download Facet 1.3.0 DMG](https://github.com/QuartzInkStudio/Facet/releases/download/v1.3.0/Facet-1.3.0.dmg) — recommended for manual installation
-- [Download Facet 1.3.0 Sparkle ZIP](https://github.com/QuartzInkStudio/Facet/releases/download/v1.3.0/Facet-1.3.0.zip) — signed update package
+- [Download Facet 1.3.1 DMG](https://github.com/QuartzInkStudio/Facet/releases/download/v1.3.1/Facet-1.3.1.dmg) — recommended for manual installation
+- [Download Facet 1.3.1 Sparkle ZIP](https://github.com/QuartzInkStudio/Facet/releases/download/v1.3.1/Facet-1.3.1.zip) — signed update package
 - [View release notes](https://facetlauncher.com/releases)
 - [Homebrew tap](https://github.com/QuartzInkStudio/homebrew-tap)
 
-Facet 1.3.0 requires an Apple silicon Mac running macOS 14.0 or later, including macOS 26 Tahoe. The app is Developer ID signed and Apple-notarized.
+Facet 1.3.1 requires an Apple silicon Mac running macOS 14.0 or later, including macOS 26 Tahoe. The app is Developer ID signed and Apple-notarized.
 
 | File | SHA-256 |
 | --- | --- |
-| `Facet-1.3.0.dmg` | `68c7eb495a93e4d1b436cb86f75370dfc5b6fc9de8540ae7abe18ff205ee4bb0` |
-| `Facet-1.3.0.zip` | `aeedb45423db3f1be80790edd2b9db1c53404f28e947d5bfaf0422c2ed71e12c` |
+| `Facet-1.3.1.dmg` | `620e5e10ad82c3a27aea6b13c210cc029e4903e96e02a827282fa8ce996dbb3a` |
+| `Facet-1.3.1.zip` | `ca842208272fd1b21bbb379b8ac5d33ebea4b8d776c242c58a1b32fb87a75417` |
 
 The ZIP archive attached to the GitHub release is the signed Sparkle update package. For a new installation, use the DMG.
 
@@ -73,7 +75,7 @@ The optional **14-day Pro trial** starts inside Facet. It requires no card, crea
 
 ## Installation
 
-1. [Download Facet 1.3.0's notarized DMG](https://github.com/QuartzInkStudio/Facet/releases/download/v1.3.0/Facet-1.3.0.dmg), or run `brew install --cask QuartzInkStudio/tap/facet`.
+1. [Download Facet 1.3.1's notarized DMG](https://github.com/QuartzInkStudio/Facet/releases/download/v1.3.1/Facet-1.3.1.dmg), or run `brew install --cask QuartzInkStudio/tap/facet`.
 2. Open the DMG and drag Facet to the Applications folder.
 3. Launch Facet and choose a global keyboard shortcut.
 4. Continue with Facet Free, start the optional Pro trial, or activate a Facet Pro license.
