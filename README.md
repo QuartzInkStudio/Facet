@@ -1,9 +1,11 @@
 # Facet — a free classic Launchpad replacement for Mac
 
-[![Download Facet 1.3.1](https://img.shields.io/badge/Download_Facet_1.3.1-DMG-8B5CF6?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/QuartzInkStudio/Facet/releases/download/v1.3.1/Facet-1.3.1.dmg)
+[![Download Facet 1.3.2](https://img.shields.io/badge/Download_Facet_1.3.2-DMG-8B5CF6?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/QuartzInkStudio/Facet/releases/download/v1.3.2/Facet-1.3.2.dmg)
 [![Facet website](https://img.shields.io/badge/Website-facetlauncher.com-17131F?style=for-the-badge)](https://facetlauncher.com/)
 
 Facet restores the familiar fullscreen app grid, keyboard search, folders, manual ordering, and Launchpad layout import on modern macOS. The fullscreen launcher and its existing global toggle shortcut remain free. Facet Pro is an optional one-time upgrade for compact mode, advanced customization, and Launch Sets with per-Mode shortcuts. Facet 1.0.29 adds Pro resources to custom Modes: up to 12 websites, files, or folders per Mode. Search resources and open them one at a time; Launch Set selection lists apps first, then resources. Compact mode keeps its classic app view and shows an optional resource switch only for Modes with configured resources. These resource features require active Pro.
+
+Facet 1.3.2 guides you through your first Pro Launch Set. Your first Pro Launch Set starts with a draft of running apps. Review your choices, then select Save and Run Launch Set. You can run it again or skip setup. Optional usage counts are off by default and can be changed in License settings.
 
 Facet 1.3.1 opens Pro checkout in the language used by the app and clarifies onboarding and terminology across seven languages.
 
@@ -21,17 +23,17 @@ Facet 1.0.30 lets you find and open Keychain Access and other macOS system utili
 
 ## Download
 
-- [Download Facet 1.3.1 DMG](https://github.com/QuartzInkStudio/Facet/releases/download/v1.3.1/Facet-1.3.1.dmg) — recommended for manual installation
-- [Download Facet 1.3.1 Sparkle ZIP](https://github.com/QuartzInkStudio/Facet/releases/download/v1.3.1/Facet-1.3.1.zip) — signed update package
+- [Download Facet 1.3.2 DMG](https://github.com/QuartzInkStudio/Facet/releases/download/v1.3.2/Facet-1.3.2.dmg) — recommended for manual installation
+- [Download Facet 1.3.2 Sparkle ZIP](https://github.com/QuartzInkStudio/Facet/releases/download/v1.3.2/Facet-1.3.2.zip) — signed update package
 - [View release notes](https://facetlauncher.com/releases)
 - [Homebrew tap](https://github.com/QuartzInkStudio/homebrew-tap)
 
-Facet 1.3.1 requires an Apple silicon Mac running macOS 14.0 or later, including macOS 26 Tahoe. The app is Developer ID signed and Apple-notarized.
+Facet 1.3.2 requires an Apple silicon Mac running macOS 14.0 or later, including macOS 26 Tahoe. The app is Developer ID signed and Apple-notarized.
 
 | File | SHA-256 |
 | --- | --- |
-| `Facet-1.3.1.dmg` | `620e5e10ad82c3a27aea6b13c210cc029e4903e96e02a827282fa8ce996dbb3a` |
-| `Facet-1.3.1.zip` | `ca842208272fd1b21bbb379b8ac5d33ebea4b8d776c242c58a1b32fb87a75417` |
+| `Facet-1.3.2.dmg` | `68bfdb15e9b60a79f07934761a488fe03673474fd0d45cdcf0dce21e2abe7621` |
+| `Facet-1.3.2.zip` | `7995ccfe58399f1d84715ce40a1c043cf297b9b1d762da8bb0021cd212f6dc59` |
 
 The ZIP archive attached to the GitHub release is the signed Sparkle update package. For a new installation, use the DMG.
 
@@ -70,12 +72,12 @@ The optional **14-day Pro trial** starts inside Facet. It requires no card, crea
 - **Mode resources:** Add up to 12 websites, files, or folders to each custom Mode, search resources, and open them one at a time. Compact mode keeps its classic app view and shows the optional resource switch only for Modes with configured resources.
 - **Folders and layout import:** Preserve familiar organization or build a new custom layout.
 - **Responsive app discovery:** Facet starts from a warm app catalog and reconciles newly installed apps promptly.
-- **Private by design:** No product analytics, advertising telemetry, or subscription.
+- **Private by design:** Optional usage counts are off by default. App names, files, license keys and device IDs are excluded from these events. No ad tracking or subscription.
 - **Native distribution:** Developer ID signed, Apple-notarized, and updated through a signed Sparkle feed.
 
 ## Installation
 
-1. [Download Facet 1.3.1's notarized DMG](https://github.com/QuartzInkStudio/Facet/releases/download/v1.3.1/Facet-1.3.1.dmg), or run `brew install --cask QuartzInkStudio/tap/facet`.
+1. [Download Facet 1.3.2's notarized DMG](https://github.com/QuartzInkStudio/Facet/releases/download/v1.3.2/Facet-1.3.2.dmg), or run `brew install --cask QuartzInkStudio/tap/facet`.
 2. Open the DMG and drag Facet to the Applications folder.
 3. Launch Facet and choose a global keyboard shortcut.
 4. Continue with Facet Free, start the optional Pro trial, or activate a Facet Pro license.

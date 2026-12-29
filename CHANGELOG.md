@@ -1,5 +1,14 @@
 # Changelog
 
+## Facet 1.3.2 - 2026-12-29
+
+Your first Pro Launch Set starts with a draft of running apps. Review your choices, then select Save and Run Launch Set. You can run it again or skip setup. Optional usage counts are off by default and can be changed in License settings.
+
+### Downloads
+
+- [Facet 1.3.2 DMG](https://github.com/QuartzInkStudio/Facet/releases/download/v1.3.2/Facet-1.3.2.dmg) for manual installation.
+- [Facet 1.3.2 Sparkle ZIP](https://github.com/QuartzInkStudio/Facet/releases/download/v1.3.2/Facet-1.3.2.zip) for in-app updates.
+
 ## Facet 1.3.1 - 2026-11-29
 
 Buying Pro from Facet now opens checkout in the language used by the app. This release also clarifies first-run guidance, the Free and Pro feature lists, and trial and purchase wording across seven languages.
